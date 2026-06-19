@@ -1,0 +1,5 @@
+support@example.com
+business@company.com
+hr.department@company.org
+john.doe@gmail.com
+sarah_smith@yahoo.com

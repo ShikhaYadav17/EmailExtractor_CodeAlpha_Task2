@@ -1,0 +1,15 @@
+Hello Team,
+
+Please contact us for support at support@example.com.
+
+For business-related queries, email:
+business@company.com
+
+You can also reach our HR department at:
+hr.department@company.org
+
+Personal Contacts:
+john.doe@gmail.com
+sarah_smith@yahoo.com
+
+Thank you!
